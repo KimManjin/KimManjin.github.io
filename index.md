@@ -27,9 +27,9 @@ I'm Manjin Kim, a Senior Researcher at [Qualcomm AI Research](https://www.qualco
 ## Publications
 - **[Tempered Self-Similarity Alignment for Physically Plausible Video Generation](https://arxiv.org/abs/2605.24962)**  
   **Manjin Kim**, Suha Kwak, and Minsu Cho, _CVPR Workshop on Video Generative Models: Benchmarks and Evaluation_ 2026.
-- **[Exploring Multi-Order Self-Similarity for Motion Understanding](https://arxiv.org/abs/2604.20760)**  
+- **[Exploring Multi-Order Self-Similarity for Motion Understanding](https://arxiv.org/abs/2604.20760)** &#91;[project page](https://kimmanjin.github.io/moss/)&#93; &#91;[code](https://github.com/KimManjin/Multi-Order-Self-Similarity)&#93;  
   **Manjin Kim\***, Heeseung Kwon\*, Karteek Alahari, and Minsu Cho (* equal contribution), _NeurIPS_ 2026.
-- **[Generic Event Boundary Detection via Denoising Diffusion](https://arxiv.org/abs/2508.12084)**  
+- **[Generic Event Boundary Detection via Denoising Diffusion](https://arxiv.org/abs/2508.12084)** &#91;[project page](https://jaejunhwang.github.io/DiffGEBD/)&#93; &#91;[code](https://github.com/JaejunHwang/DiffGEBD)&#93;  
   Jaejun Hwang\*, Dayoung Gong\*, **Manjin Kim**, and Minsu Cho (* equal contribution), _ICCV_ 2025.
 - **[Learning correlation structures for vision transformers](https://arxiv.org/abs/2404.03924)** &#91;[project page](https://kimmanjin.github.io/structsa/)&#93; &#91;[code](https://kimmanjin.github.io/structsa/)&#93;  
   **Manjin Kim**, Paul Hongsuck Seo\*, Cordelia Schmid, and Minsu Cho\* (* corresponding authors), _CVPR_ 2024.
@@ -46,7 +46,7 @@ I'm Manjin Kim, a Senior Researcher at [Qualcomm AI Research](https://www.qualco
 
 ## Industry experiences
 - **Senior Researcher**, [Qualcomm AI Research](https://www.qualcomm.com/research/artificial-intelligence), Seoul, Korea (Mar. 2026 - present)
-- **Student Researcher**, [Google Research]([https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/](https://research.google/)), France (Jul. 2022 - Jan. 2023)
+- **Student Researcher**, [Google Research](https://research.google/), France (Jul. 2022 - Jan. 2023)
     + Developed a multimodal long-form video captioning system.
     + Host: [Paul Hongsuck Seo](https://phseo.github.io/)
 - **Research Intern**, [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/), remote (Dec. 2020 - June. 2021)
